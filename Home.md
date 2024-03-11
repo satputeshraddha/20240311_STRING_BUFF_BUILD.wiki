@@ -23,8 +23,11 @@ charAt(): This method is used to find the value of a single character in a Strin
 * * * * * * * *  StringBuilder * * * * * * * * 
 
 > StringBuilder in Java is a sequence of mutable characters. 
+
 > StringBuilder provides an alternate class to make strings that can be modified as we know that strings are immutable.
+
 > It is very similar to StringBuffer, but where these two differ is in the synchronization. 
+
 > StringBuilder is not synchronized, which in turn means it is not thread-safe.
 
  StringBuilder also has four defined constructors as follows:
