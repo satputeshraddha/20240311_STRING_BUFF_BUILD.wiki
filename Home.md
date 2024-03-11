@@ -1,6 +1,6 @@
-* * * * * * * * * * *StringBuffer * * * * * * * * * * 
+* * * * * * * * StringBuffer * * * * * * * * * * 
 
-> String Buffer is a class modification used in Java to add more functionality to the strings by giving characteristics like mutability. 
+>String Buffer is a class modification used in Java to add more functionality to the strings by giving characteristics like mutability. 
 
  StringBuffer has four defined constructors are as follows:
 
@@ -17,7 +17,7 @@ Insert (): This method is used to insert one string into another string.
 charAt(): This method is used to find the value of a single character in a StringBuffer.
 
 
-* * * * * * * * * StringBuilder * * * * * * * * * *
+* * * * * * * *  StringBuilder * * * * * * * * * *
 
 > StringBuilder in Java is a sequence of mutable characters. 
 > StringBuilder provides an alternate class to make strings that can be modified as we know that strings are immutable.
@@ -40,16 +40,16 @@ Substring (): If you’re going to get a portion of a string you can obtain it b
 * * * * When to use StringBuffer and StringBuilder * * * *
 
 > StringBuffer is a thread-safe implementation and therefore slower than the StringBuilder.
-> In single-threaded programs, we can take of the StringBuilder. Yet, the performance gain of StringBuilder over StringBuffer may be too small to justify 
-  replacing it everywhere. It’s always a good idea to profile the application and understand its runtime performance characteristics before doing any 
+  > In single-threaded programs, we can take of the StringBuilder. Yet, the performance gain of StringBuilder over StringBuffer may be too small to justify 
+  >replacing it everywhere. It’s always a good idea to profile the application and understand its runtime performance characteristics before doing any 
   kind of work to replace one implementation with another.
-> StringBuffer is thread-safe, meaning it's designed to be used in multi-threaded environments where multiple threads might be accessing or modifying it 
-  concurrently.
-> Because of its thread safety, StringBuffer operations tend to be slower compared to StringBuilder.
-> It's synchronized, which means its methods are inherently thread-safe, but this synchronization overhead can lead to performance penalties.
-> Generally, you should use StringBuffer when you need to ensure thread safety or when you're working in a multi-threaded environment.
-> StringBuilder is not thread-safe, making it faster than StringBuffer.
-> It's more efficient in single-threaded scenarios because it doesn't have the synchronization overhead of StringBuffer.
-> StringBuilder is generally preferred in situations where you're working in a single-threaded environment or where you're sure that concurrent access 
-  won't be an issue.
+  > StringBuffer is thread-safe, meaning it's designed to be used in multi-threaded environments where multiple threads might be accessing or modifying 
+   it  concurrently.
+  > Because of its thread safety, StringBuffer operations tend to be slower compared to StringBuilder.
+  > It's synchronized, which means its methods are inherently thread-safe, but this synchronization overhead can lead to performance penalties.
+  > Generally, you should use StringBuffer when you need to ensure thread safety or when you're working in a multi-threaded environment.
+  > StringBuilder is not thread-safe, making it faster than StringBuffer.
+  > It's more efficient in single-threaded scenarios because it doesn't have the synchronization overhead of StringBuffer.
+  > StringBuilder is generally preferred in situations where you're working in a single-threaded environment or where you're sure that concurrent access 
+   won't be an issue.
 
