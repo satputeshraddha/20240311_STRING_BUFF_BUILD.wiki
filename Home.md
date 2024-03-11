@@ -1,6 +1,6 @@
 * * * * * * * * StringBuffer * * * * * * * * 
 
->String Buffer is a class modification used in Java to add more functionality to the strings by giving characteristics like mutability. 
+String Buffer is a class modification used in Java to add more functionality to the strings by giving characteristics like mutability. 
 
  StringBuffer has four defined constructors are as follows:
 
