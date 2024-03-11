@@ -30,8 +30,11 @@ charAt(): This method is used to find the value of a single character in a Strin
  StringBuilder also has four defined constructors as follows:
 
 StringBuilder(): It creates an empty StringBuilder with a room for 16 characters.
+
 StringBuilder(int size): It makes an empty string with a specified size.
+
 StringBuilder(CharSequence seq): It creates a StringBuilder containing the same characters as the specified CharSequence.
+
 StringBuilder(String str): Creates a String Builder object with an initially specified string str.
 
 methods we can use on StringBuilders:
